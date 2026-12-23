@@ -59,7 +59,7 @@ install_apt_pkgs() {
     build-essential gcc g++ make pkg-config \
     ripgrep fd-find fzf \
     python3 python3-pip python3-venv \
-    nodejs npm \
+    nodejs \
     golang-go \
     default-jdk \
     cargo rustc \
@@ -77,7 +77,7 @@ install_dnf_pkgs() {
     @development-tools gcc gcc-c++ make pkgconf-pkg-config \
     ripgrep fd-find fzf \
     python3 python3-pip \
-    nodejs npm \
+    nodejs \
     golang \
     java-latest-openjdk-devel \
     cargo rust \
@@ -95,7 +95,7 @@ install_pacman_pkgs() {
     base-devel gcc make pkgconf \
     ripgrep fd fzf \
     python python-pip \
-    nodejs npm \
+    nodejs \
     go \
     jdk-openjdk \
     rust cargo \
